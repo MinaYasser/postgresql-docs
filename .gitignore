@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Database backups & dumps
+*.sql
+*.dump
+*.bak
+backups/
+
+# Temporary files & image archives
+*.tar
+*.tar.gz
+tmp_*/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
